@@ -1,0 +1,15 @@
+#root {
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+.read-the-docs {
+  color: #888;
+}
+
+.container app-container {
+  width: 100%;
+}
